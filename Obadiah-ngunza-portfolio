@@ -1,0 +1,86 @@
+# 👋 Hello, I'm Obadiah Ngunza
+
+*Electrical & Electronic Engineer | Embedded Systems Developer | IoT & Automation Specialist*
+
+Welcome to my portfolio repository. Here you'll find a collection of my projects, contributions, and professional journey in electronics, firmware development, and automation engineering.
+
+---
+
+## 🛠️ *Technical Stack & Expertise*
+
+| *Domain*               | *Technologies & Tools*                                                                 |
+|--------------------------|------------------------------------------------------------------------------------------|
+| *Embedded Systems*     | C/C++, Arduino, ESP32, STM32, FreeRTOS, ARM Cortex-M                                     |
+| *Circuit Design*       | Altium Designer, KiCad, LTspice, PCB Prototyping, Signal Integrity                      |
+| *Automation & Control* | PLC (Siemens, Allen-Bradley), SCADA, MATLAB/Simulink, LabVIEW                            |
+| *IoT & Cloud*          | MQTT, Node-RED, AWS IoT, Raspberry Pi, LoRa, BLE                                         |
+| *Software & DevOps*    | Python, Git, Docker, CI/CD, Linux, REST APIs                                             |
+
+---
+
+## 📌 *Featured Projects*
+
+### 🔌 *Smart Grid Monitoring System*
+- Real-time energy monitoring using ESP32 and custom PCB
+- Cloud dashboard for data visualization (Grafana + InfluxDB)
+- [View Repository](#) | [Live Demo](#)
+
+### 🏡 *Home Automation Hub*
+- Voice-controlled automation using Raspberry Pi + Node-RED
+- Integration with Zigbee, Wi-Fi, and IR devices
+- [View Repository](#) | [Case Study](#)
+
+### ⚡ *High-Efficiency DC-DC Converter*
+- Custom-designed buck-boost converter with 92% efficiency
+- Simulation, PCB design, and thermal analysis included
+- [View Design Files](#) | [Test Report](#)
+
+---
+
+## 📈 *GitHub Activity*
+
+![Contribution Graph](https://ghchart.rshah.org/0796857336)
+
+- *15+ contributions* in the past year
+- Active in *embedded systems* and *open-source hardware* communities
+- Regular commits to personal and collaborative projects
+
+---
+
+## 📬 *Connect With Me*
+
+| Platform       | Link                                   |
+|----------------|----------------------------------------|
+| *LinkedIn*   | [linkedin.com/in/obadiah-ngunza]WhatsApp0796857336|
+ *Lin
+| *Portfolio*  | [obadiah.dev](#)                       |
+| *Email*      | hi@obadiah.dev                         |
+| *GitHub*     | [github.com/0796857336](#)             |
+
+---
+
+## 📄 *Resume & Certifications*
+- 📥 [Download Resume (PDF)](#)
+- 🏅 [Embedded Systems Specialization (Coursera)](#)
+- ⚡ [PCB Design & Signal Integrity Certification](#)
+
+---
+
+## 🎯 *Currently Working On*
+- 🔬 *Research:* Low-power wireless sensor networks for agriculture
+- 🧠 *Learning:* Rust for embedded systems
+- 🛠️ *Building:* Open-source modular robotics platform
+
+---
+
+## 📊 *GitHub Stats*
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=0796857336&show_icons=true&theme=dark)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=0796857336&layout=compact&theme=dark)
+
+---
+
+> "Engineering is not only about solving problems—it's about creating systems that make the world more efficient, connected, and intelligent."
+
+---
